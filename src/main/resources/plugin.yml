@@ -1,0 +1,13 @@
+name: PureSkins
+version: '1.0'
+
+main: dev.minixr9k.pureSkins.PureSkins
+api-version: '1.21'
+load: POSTWORLD
+commands:
+  skin:
+    permission: pureskins.skin
+
+permissions:
+  pureskins.skin:
+    default: true
